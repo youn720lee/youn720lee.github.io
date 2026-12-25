@@ -106,6 +106,8 @@
   pages: 1–7
   links:
     doi: https://doi.org/10.1109/AVSS61716.2024.10672565
+    project: https://youn720lee.github.io/reg-net/
+    code: https://github.com/youn720lee/reg-net
 
 - key: lee2022perception
   title: Perception-Friendly Video Enhancement for Autonomous Driving under Adverse Weather Conditions
