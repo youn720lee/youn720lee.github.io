@@ -234,6 +234,8 @@ a.pub-thumb:hover img { transform: scale(1.03); }
 .pub-venue { color: var(--muted); font-size: 0.88rem; margin-bottom: 6px; }
 .pub-venue .venue { font-style: italic; }
 .pub-venue .acr { color: var(--accent-ink); font-weight: 700; font-style: normal; }
+.pub-oral { color: #000; font-weight: 700; white-space: nowrap; }
+[data-theme="dark"] .pub-oral { background: var(--fg); border-radius: 3px; padding: 0 .2em; }
 .pub-extra { color: var(--fg-soft); }
 .pub-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
 .pub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
@@ -245,7 +247,9 @@ a.pub-thumb:hover img { transform: scale(1.03); }
 [data-theme="dark"] .type-journal { color: #34d399; }
 [data-theme="dark"] .type-workshop { color: #a78bfa; }
 [data-theme="dark"] .type-preprint { color: #f87171; }
-.badge { display: inline-flex; align-items: center; gap: 5px; font-size: 0.75rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: var(--bg-alt); border: 1px solid var(--line); color: var(--fg-soft); }
+.badge, .pub-links .btn { font-size: 0.75rem; padding: 2px 9px; }
+.pub-links .btn { min-height: 0; line-height: inherit; }
+.badge { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; border-radius: 999px; background: var(--bg-alt); border: 1px solid var(--line); color: var(--fg-soft); }
 .badge-award { background: var(--award-bg); border-color: var(--award-line); color: var(--award); font-weight: 700; font-size: 0.8rem; padding: 3px 11px; }
 .badge-award .icon { width: 1.05em; height: 1.05em; }
 .pub-links { display: flex; flex-wrap: wrap; gap: 6px; }

@@ -1,6 +1,6 @@
 {%- set L = profile.links -%}
-{%- set link_order = [("arxiv","arXiv"),("code","Code"),("project","Project Page"),("dataset","Dataset"),("video","Video"),("slides","Slides"),("poster","Poster")] -%}
-{%- set button_keys = ["arxiv","code","project","dataset","video","slides","poster"] -%}
+{%- set link_order = [("project","Project Page"),("code","Code"),("arxiv","arXiv"),("dataset","Dataset"),("video","Video"),("slides","Slides"),("poster","Poster")] -%}
+{%- set button_keys = link_order | map("first") | list -%}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -193,15 +193,16 @@
                 {% for a in p.authors %}{% if a == self_name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}
               </p>
               <p class="pub-venue">
-                <span class="venue">{{ p.venue_html | safe }}</span>{% if p.note %} <span class="pub-extra">{{ p.note_html | safe }}</span>{% endif %}{% if p.volume %}, vol. {{ p.volume }}{% endif %}{% if p.number %}, no. {{ p.number }}{% endif %}{% if p.pages %}, pp. {{ p.pages }}{% endif %}{% if not p.note %}, {{ p.year }}{% endif %}.
+                <span class="venue">{{ p.venue_html | safe }}</span>{% if p.note %} <span class="pub-extra">{{ p.note_html | safe }}</span>{% endif %}{% if p.volume %}, vol. {{ p.volume }}{% endif %}{% if p.number %}, no. {{ p.number }}{% endif %}{% if p.pages %}, pp. {{ p.pages }}{% endif %}{% if not p.note %}, {{ p.year }}{% endif %}.{% if "Oral" in p.tags %}&nbsp;<strong class="pub-oral">[Oral]</strong>{% endif +%}
               </p>
-              {% set has_meta = p.tags or p.award %}
+              {% set badges = p.tags | reject("equalto", "Oral") | list %}
+              {% set has_meta = badges or p.award %}
               {% set has_btn = (p.links | select("in", button_keys) | list | length) > 0 %}
               {% if has_meta or has_btn %}
               <div class="pub-foot">
                 {% if has_meta %}
                 <div class="pub-meta">
-                  {% for t in p.tags %}<span class="badge">{{ t }}</span>{% endfor %}
+                  {% for t in badges %}<span class="badge">{{ t }}</span>{% endfor %}
                   {% if p.award %}<span class="badge badge-award"><svg class="icon"><use href="#i-trophy"/></svg>{{ p.award }}</span>{% endif %}
                 </div>
                 {% endif %}

@@ -11,7 +11,7 @@
 #   type       : journal | conference | workshop | preprint | domestic
 #   selected   : true to show under the "Selected" filter
 #   award      : optional award string (e.g. "Best Student Paper Award")
-#   tags       : optional list of badges (Oral, Spotlight, To appear ...)
+#   tags       : Oral appears next to the year; other tags appear as badges
 #   note       : optional free text shown after the venue
 #   volume / number / pages : optional bibliographic details
 #   links      : optional dict — paper, arxiv, code, project, video, slides, poster, dataset, doi
@@ -26,6 +26,7 @@
   venue_short: WACV
   year: 2027
   type: conference
+  tags: [Oral]
   selected: true
   links:
     paper: https://openaccess.thecvf.com/content/WACV2027/html/Lee_Not_All_Lines_Are_Equal_Input-Adaptive_Line_Segment_Detection_WACV_2027_paper.html
@@ -73,6 +74,7 @@
   venue_short: ICIP
   year: 2024
   type: conference
+  tags: [Oral]
   selected: true
   pages: 312–318
   links:
@@ -98,6 +100,7 @@
   venue_short: AVSS
   year: 2024
   type: conference
+  tags: [Oral]
   selected: true
   award: Best Paper Runner-Up Award
   pages: 1–7
@@ -111,6 +114,7 @@
   venue_short: ICRA
   year: 2022
   type: conference
+  tags: [Oral]
   selected: true
   pages: 7760–7767
   links:
@@ -217,6 +221,7 @@
   venue_short: ICRA
   year: 2021
   type: conference
+  tags: [Oral]
   selected: true
   pages: 13746–13753
   links:
@@ -230,6 +235,7 @@
   venue_short: ICIP
   year: 2021
   type: conference
+  tags: [Oral]
   pages: 574–578
   links:
     doi: https://doi.org/10.1109/ICIP42928.2021.9506312
@@ -241,6 +247,7 @@
   venue_short: IV
   year: 2020
   type: conference
+  tags: [Oral]
   selected: true
   award: Best Student Paper Award
   pages: 723–730
@@ -269,6 +276,7 @@
   venue_short: ECCVW
   year: 2020
   type: workshop
+  tags: [Oral]
   pages: 228–244
   links:
     doi: https://doi.org/10.1007/978-3-030-68238-5_17
@@ -292,6 +300,7 @@
   venue_short: ICCVW
   year: 2019
   type: workshop
+  tags: [Oral]
   selected: true
   award: Outstanding Paper Award (RLQ Workshop)
   links:
@@ -317,6 +326,7 @@
   venue_short: VISAPP
   year: 2019
   type: conference
+  tags: [Oral]
   pages: 68–76
   links:
     doi: https://doi.org/10.5220/0007378300680076
