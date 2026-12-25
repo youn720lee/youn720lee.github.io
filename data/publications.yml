@@ -29,6 +29,7 @@
   selected: true
   links:
     paper: https://openaccess.thecvf.com/content/WACV2027/html/Lee_Not_All_Lines_Are_Equal_Input-Adaptive_Line_Segment_Detection_WACV_2027_paper.html
+    code: https://github.com/youn720lee/mambaweave
     project: https://youn720lee.github.io/mambaweave/
 
 - key: seo2026anomaly
