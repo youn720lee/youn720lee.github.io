@@ -250,7 +250,8 @@ a.pub-thumb:hover img { transform: scale(1.03); }
 .badge, .pub-links .btn { font-size: 0.75rem; padding: 2px 9px; }
 .pub-links .btn { min-height: 0; line-height: inherit; }
 .badge { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; border-radius: 999px; background: var(--bg-alt); border: 1px solid var(--line); color: var(--fg-soft); }
-.badge-award { background: var(--award-bg); border-color: var(--award-line); color: var(--award); font-weight: 700; font-size: 0.8rem; padding: 3px 11px; }
+.badge-award { background: var(--award-bg); border-color: var(--award-line); color: var(--award); font-weight: 700; }
+.d-venue .badge-award { font-size: 0.8rem; padding: 3px 11px; }
 .badge-award .icon { width: 1.05em; height: 1.05em; }
 .pub-links { display: flex; flex-wrap: wrap; gap: 6px; }
 .btn {
