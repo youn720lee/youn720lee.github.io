@@ -27,8 +27,9 @@
   year: 2027
   type: conference
   selected: true
-  tags: [To appear]
-  links: {}
+  links:
+    paper: https://openaccess.thecvf.com/content/WACV2027/html/Lee_Not_All_Lines_Are_Equal_Input-Adaptive_Line_Segment_Detection_WACV_2027_paper.html
+    project: https://youn720lee.github.io/mambaweave/
 
 - key: seo2026anomaly
   title: Anomaly as Non-Conformity via Training-Free Graph Laplacian Energy Minimization
